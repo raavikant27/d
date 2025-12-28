@@ -1,0 +1,1975 @@
+{
+  "creators": [
+    {
+      "id": "creator_001",
+      "name": "Striver (Raj Vikramaditya)",
+      "slug": "striver",
+      "profileImage": "/images/creators/striver.png",
+      "headline": "SDE-2 @ Google | DSA Expert | 500K+ YouTube Subscribers",
+      "bio": "Helping students crack FAANG interviews with structured DSA courses. Created the famous A-Z DSA sheet with 400+ problems.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "featuredVideo": "h3uDCJ5mvgw",
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "competitive-programming",
+          "name": "Competitive Programming",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/@takeUforward",
+          "subscribers": 500000
+        },
+        "linkedin": "https://www.linkedin.com/in/rajstriver/",
+        "twitter": "https://twitter.com/striver_79",
+        "website": "https://takeuforward.org"
+      },
+      "stats": {
+        "totalViews": 5000000,
+        "totalBookmarks": 15000,
+        "averageRating": 4.9,
+        "reviewCount": 2500
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2024-01-10"
+      },
+      "contentTypes": [
+        "video",
+        "article",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "algorithms",
+        "faang",
+        "interview-prep"
+      ],
+      "company": [
+        "Google",
+        "Amazon",
+        "Media.net"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_002",
+      "name": "NeetCode",
+      "slug": "neetcode",
+      "profileImage": "/images/creators/neetcode.png",
+      "headline": "Ex-Google SWE | LeetCode Expert | 300K+ YouTube",
+      "bio": "Simplified DSA explanations with visual diagrams. Created the NeetCode 150 list.",
+      "country": "United States",
+      "language": [
+        "English"
+      ],
+      "featuredVideo": "8wysIxzqgPI",
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "leetcode",
+          "name": "LeetCode Problems",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/@NeetCode",
+          "subscribers": 300000
+        },
+        "linkedin": "https://www.linkedin.com/in/navdeep-singh-3aaa14161/",
+        "website": "https://neetcode.io"
+      },
+      "stats": {
+        "totalViews": 3000000,
+        "totalBookmarks": 12000,
+        "averageRating": 4.8,
+        "reviewCount": 1800
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2024-02-15"
+      },
+      "contentTypes": [
+        "video"
+      ],
+      "experienceLevel": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "leetcode",
+        "coding-interview"
+      ],
+      "company": [
+        "Google"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_003",
+      "name": "Gaurav Sen",
+      "slug": "gaurav-sen",
+      "profileImage": "/images/creators/gaurav-sen.png",
+      "headline": "Ex-Uber | System Design Expert | Tech Educator",
+      "bio": "Making system design approachable for everyone. Creator of the popular System Design Interview series.",
+      "country": "India",
+      "language": [
+        "English"
+      ],
+      "featuredVideo": "OYvlznJ4IZQ",
+      "topics": [
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "distributed-systems",
+          "name": "Distributed Systems",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/@gkcs",
+          "subscribers": 450000
+        },
+        "linkedin": "https://www.linkedin.com/in/gkcs/",
+        "twitter": "https://twitter.com/gkcs_",
+        "website": "https://interviewready.io"
+      },
+      "stats": {
+        "totalViews": 4000000,
+        "totalBookmarks": 18000,
+        "averageRating": 4.9,
+        "reviewCount": 3200
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2024-01-20"
+      },
+      "contentTypes": [
+        "video",
+        "article"
+      ],
+      "experienceLevel": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "system-design",
+        "distributed-systems",
+        "scalability"
+      ],
+      "company": [
+        "Uber"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_004",
+      "name": "Traversy Media (Brad Traversy)",
+      "slug": "traversy-media",
+      "profileImage": "/images/creators/traversy_media.png",
+      "headline": "Web Development Guru | 2M+ YouTube | Full Stack Expert",
+      "bio": "Teaching practical web development since 2009. Over 1000 tutorials covering everything from HTML to advanced frameworks. 500,000+ course students on TraversyMedia.com",
+      "country": "United States",
+      "language": [
+        "English"
+      ],
+      "featuredVideo": "gQnBetuyktk",
+      "topics": [
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "react",
+          "name": "React",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/@TraversyMedia",
+          "subscribers": 2000000
+        },
+        "linkedin": "https://www.linkedin.com/company/traversy-media/",
+        "website": "https://www.traversymedia.com/",
+        "twitter": "https://twitter.com/traversymedia"
+      },
+      "stats": {
+        "totalViews": 10000000,
+        "totalBookmarks": 25000,
+        "averageRating": 4.8,
+        "reviewCount": 5000
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2024-01-05"
+      },
+      "contentTypes": [
+        "video",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "web-development",
+        "javascript",
+        "react",
+        "node",
+        "full-stack"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_005",
+      "name": "Fireship",
+      "slug": "fireship",
+      "profileImage": "/images/creators/fireship.png",
+      "headline": "Code in 100 Seconds | Modern Web Development | 2.5M+ Subs",
+      "bio": "Quick, entertaining, and informative coding tutorials. Perfect for developers who want to stay updated with the latest tech.",
+      "country": "United States",
+      "language": [
+        "English"
+      ],
+      "featuredVideo": "yl0YWA2K2B0",
+      "topics": [
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "firebase",
+          "name": "Firebase",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/@Fireship",
+          "subscribers": 2500000
+        },
+        "website": "https://fireship.io",
+        "twitter": "https://twitter.com/fireship_dev"
+      },
+      "stats": {
+        "totalViews": 12000000,
+        "totalBookmarks": 30000,
+        "averageRating": 4.9,
+        "reviewCount": 6000
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2024-01-08"
+      },
+      "contentTypes": [
+        "video",
+        "course",
+        "article"
+      ],
+      "experienceLevel": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "web-development",
+        "javascript",
+        "firebase",
+        "modern-web"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_006",
+      "name": "Ashish Pratap Singh",
+      "slug": "ashish-pratap-singh",
+      "profileImage": "/images/creators/ashish_pratap_singh.png",
+      "headline": "Founder @ AlgoMaster.io | System Design & DSA Expert | 231K+ LinkedIn",
+      "bio": "Creator of AlgoMaster.io - helping engineers master system design and algorithms. Previously at top tech companies, now dedicated to making complex concepts simple and accessible.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "featuredVideo": "SkT8tDy45fU",
+      "topics": [
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://www.youtube.com/@ashishps_1",
+          "subscribers": 50000
+        },
+        "linkedin": "https://www.linkedin.com/in/ashishps1/",
+        "website": "https://algomaster.io",
+        "twitter": "https://twitter.com/ashishps_1"
+      },
+      "stats": {
+        "totalViews": 2000000,
+        "totalBookmarks": 8000,
+        "averageRating": 4.9,
+        "reviewCount": 1200
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-26"
+      },
+      "contentTypes": [
+        "article",
+        "course",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "system-design",
+        "dsa",
+        "interview-prep",
+        "algomaster"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_007",
+      "name": "Chandan Agrawal",
+      "slug": "chandan-agrawal",
+      "profileImage": "/images/creators/chandan_agrawal.png",
+      "headline": "SDE-2 @ Microsoft | Ex-Infosys | 157K+ LinkedIn | AlgoTracker.in Creator",
+      "bio": "Engineer at Microsoft passionate about DSA, LLD, and HLD. Created AlgoTracker.in - a platform with 800+ curated DSA problems, C++ solutions, and comprehensive interview preparation resources including Blind75, LeetCode150, SQL, and System Design. Open for collaborations.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "featuredVideo": "DfVf5vj4sJY",
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "leetcode",
+          "name": "LeetCode Problems",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://www.youtube.com/",
+          "subscribers": 10000
+        },
+        "linkedin": "https://www.linkedin.com/in/chandanagrawal23/",
+        "website": "https://www.algotracker.in/",
+        "twitter": "https://twitter.com/chandan223344"
+      },
+      "stats": {
+        "totalViews": 1500000,
+        "totalBookmarks": 7000,
+        "averageRating": 4.8,
+        "reviewCount": 1000
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-26"
+      },
+      "contentTypes": [
+        "article",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "leetcode",
+        "interview-prep",
+        "system-design",
+        "blind75",
+        "lld",
+        "hld"
+      ],
+      "company": [
+        "Microsoft"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_008",
+      "name": "Love Babbar",
+      "slug": "love-babbar",
+      "profileImage": "/images/creators/love_babbar.png",
+      "headline": "Building CodeHelp | Ex-Amazon | Ex-Microsoft | TedX Speaker",
+      "bio": "Founder of CodeHelp and Supreme Batch. Helping millions of students master DSA, System Design, and crack tech interviews. Former SDE at Amazon and Microsoft with a mission to make quality tech education accessible to everyone.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "featuredVideo": "HSWKPWN6fTQ",
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://www.youtube.com/@CodeHelp",
+          "subscribers": 850000
+        },
+        "linkedin": "https://www.linkedin.com/in/love-babbar-38ab2887/",
+        "website": "https://www.codehelp.in/"
+      },
+      "stats": {
+        "totalViews": 12000000,
+        "totalBookmarks": 35000,
+        "averageRating": 4.9,
+        "reviewCount": 8500
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-26"
+      },
+      "contentTypes": [
+        "video",
+        "course",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "system-design",
+        "interview-prep",
+        "codehelp",
+        "supreme-batch",
+        "faang"
+      ],
+      "company": [
+        "Amazon",
+        "Microsoft"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_009",
+      "name": "Akshay Saini",
+      "slug": "akshay-saini",
+      "profileImage": "/images/creators/akshay_saini.png",
+      "headline": "Ex-Uber | JavaScript Expert | Namaste Dev Creator | 2M+ Devs",
+      "bio": "Teaching code. Creating impact. 2M+ devs and counting. Creator of Namaste JavaScript and Namaste React series. Former Software Engineer at Uber, Paytm, and Lendingkart. Passionate about making JavaScript concepts crystal clear through deep-dive tutorials and interview preparation content.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "featuredVideo": "lAf8RZh5lng",
+      "topics": [
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "react",
+          "name": "React",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://www.youtube.com/akshaymarch7",
+          "subscribers": 2000000
+        },
+        "linkedin": "https://www.linkedin.com/in/akshaymarch7/",
+        "twitter": "https://twitter.com/akshaymarch7",
+        "website": "https://namastedev.com"
+      },
+      "stats": {
+        "totalViews": 20000000,
+        "totalBookmarks": 45000,
+        "averageRating": 4.9,
+        "reviewCount": 12000
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-26"
+      },
+      "contentTypes": [
+        "video",
+        "course",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "javascript",
+        "react",
+        "namaste-dev",
+        "interview-prep",
+        "web-development",
+        "frontend"
+      ],
+      "company": [
+        "Uber"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_010",
+      "name": "Hitesh Choudhary",
+      "slug": "hitesh-choudhary",
+      "profileImage": "/images/creators/hitesh_choudhary.png",
+      "headline": "Chai aur Code | Ex-CTO iNeuron | Co-Founder Learnyst | Ex-PW",
+      "bio": "Tech educator with 9+ years of creating content. Founder of LearnCodeOnline (acquired by iNeuron). Former CTO at iNeuron.ai and Senior Director at PhysicsWallah. Teaching JavaScript, Python, Machine Learning, and more. Creator of 'Chai aur Code' series making tech accessible to millions.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "featuredVideo": "U59FUduO6wY",
+      "topics": [
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "machine-learning",
+          "name": "Machine Learning",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "cloud-computing",
+          "name": "Cloud Computing",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://www.youtube.com/@HiteshCodeLab",
+          "subscribers": 1500000
+        },
+        "linkedin": "https://www.linkedin.com/in/hiteshchoudhary/",
+        "twitter": "https://twitter.com/Hiteshdotcom",
+        "website": "https://hiteshchoudhary.com"
+      },
+      "stats": {
+        "totalViews": 15000000,
+        "totalBookmarks": 38000,
+        "averageRating": 4.8,
+        "reviewCount": 9500
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-26"
+      },
+      "contentTypes": [
+        "video",
+        "course",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "javascript",
+        "python",
+        "chai-aur-code",
+        "web-development",
+        "machine-learning",
+        "cloud-computing",
+        "edtech"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_011",
+      "name": "Nishant Chahar",
+      "slug": "nishant-chahar",
+      "profileImage": "/images/creators/nishant_chahar.png",
+      "headline": "Ex-Microsoft | Founder @ Tayyari & Algoprep | Smart India Hackathon Winner",
+      "bio": "Building Tayyari and Algoprep! Ex-Software Engineer at Microsoft, graduated from NSIT. Former intern at Samsung Research Institute Bangalore in Network R&D team. Winner of Smart India Hackathon'20. Passionate about DSA, interview preparation, and making tech education accessible. Love to paint, cook, and code.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "featuredVideo": "KFkVUrg0D1s",
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "competitive-programming",
+          "name": "Competitive Programming",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "advanced"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://www.youtube.com/@nishantchahar",
+          "subscribers": 250000
+        },
+        "linkedin": "https://www.linkedin.com/in/chaharnishant11/",
+        "twitter": "https://x.com/nishantchahar11",
+        "website": "https://algoprep.in"
+      },
+      "stats": {
+        "totalViews": 3500000,
+        "totalBookmarks": 18000,
+        "averageRating": 4.7,
+        "reviewCount": 4200
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-26"
+      },
+      "contentTypes": [
+        "video",
+        "course",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "interview-prep",
+        "algoprep",
+        "tayyari",
+        "competitive-programming",
+        "microsoft",
+        "faang"
+      ],
+      "isPremium": false,
+      "isFeatured": true
+    },
+    {
+      "id": "creator_012",
+      "name": "Vivek Gupta",
+      "slug": "vivek-gupta",
+      "profileImage": "/images/creators/vivek-gupta.png",
+      "headline": "Ex-Google | ICPC World Finalist | Founder @ AlgoZenith",
+      "bio": "I'm Vivek, an engineer, Ex-Googler, ICPC World Finalist turned educator, and founder of AlgoZenith. I've taught Data Structures, Algorithms, and Competitive Programming to over 3000+ students and worked with 10+ engineering colleges to bridge the gap between college learning and real-world tech careers. Through AlgoZenith, I help students crack top product-based companies and become industry-ready. On this channel, you'll find videos on coding strategies, roadmaps, interview prep, and everything you need to level up your software career.",
+      "country": "India",
+      "language": [
+        "English"
+      ],
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "competitive-programming",
+          "name": "Competitive Programming",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/@vivekgupta3484",
+          "subscribers": 71300
+        },
+        "website": "https://maang.in",
+        "linkedin": "https://www.linkedin.com/in/acraider/",
+        "linktree": "https://linktr.ee/vivek_gupta"
+      },
+      "stats": {
+        "totalViews": 4189427,
+        "totalBookmarks": 8378,
+        "averageRating": 4.7,
+        "reviewCount": 2094
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "competitive-programming",
+        "interview-prep",
+        "algozenith",
+        "icpc",
+        "google"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/s6U2oMidVfDifmeuc5TMG0ZsbUNMRhyHYFf8YMjQRLcBptMlVxcwG6bGihUBlbZFHfkH428mbw=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "5qSOpJEtMKQ"
+    },
+    {
+      "id": "creator_013",
+      "name": "Apna College",
+      "slug": "apna-college",
+      "profileImage": "https://yt3.ggpht.com/FEcjRtez5od8UowDo6tTt9WlE-MrIFEmcwPMTORmK9Swk6KCklOmA3xfIG9WuLWfNYfNThQE=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Shradha Khapra: Co-Founder @ Apna College | 7M+ YT | Ex-Microsoft | Google SPS'20",
+      "bio": "Started with a vision to provide learning that helps students get placed in Tech companies. Syllabus needs to be updated as per industry standards and college old curriculum should not be a barrier for any student.\n\nSigning off, your mentor - Shradha Khapra, Founder Apna College, Ex-Microsoft Software Engineer, Google SPS, DRDO. \n\nFor College Seminars or invitation you can contact at : shradhakhapra1899@gmail.com",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCBwmMxybNva6P_5VmxjzwqA",
+          "subscribers": 7330000
+        },
+        "linkedin": "https://www.linkedin.com/in/shradha-khapra/",
+        "website": "https://apnacollege.in",
+        "instagram": "https://instagram.com/shradhakhapra/?hl=en",
+        "linktree": "https://linktr.ee/apnacollege.in"
+      },
+      "stats": {
+        "totalViews": 1201453916,
+        "totalBookmarks": 2402907,
+        "averageRating": 4.5,
+        "reviewCount": 600726
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "web-development",
+        "interview-prep",
+        "placement",
+        "college"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/FEcjRtez5od8UowDo6tTt9WlE-MrIFEmcwPMTORmK9Swk6KCklOmA3xfIG9WuLWfNYfNThQE=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "zELgyn0mz1g",
+      "company": [
+        "Microsoft"
+      ]
+    },
+    {
+      "id": "creator_014",
+      "name": "CodeWithHarry",
+      "slug": "codewithharry",
+      "profileImage": "https://yt3.ggpht.com/ytc/AIdro_kX3sdbuu3KFmRPsmlu0R5Rx_BhpxwupjtvJmkEdNfla7w=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Quality Programming Videos in Hindi | Data Science Expert | 9M+ YouTube Subscribers",
+      "bio": "Code With Harry is my attempt to teach basics and those coding techniques to people in short time which took me ages to learn.\nAt Code With Harry, I provide a quick and to the point demo along with resources of anything and everything I teach. Source code and other resources are hosted on my website CodeWithHarry.com. I provide source code(if any) in the description of every video.\nQuality programming videos in Hindi :)\nBusiness enquiries: harry@codewithharry.com",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "data-science",
+          "name": "Data Science",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCeVMnSShP_Iviwkknt83cww",
+          "subscribers": 9300000
+        },
+        "website": "https://codewithharry.com",
+        "instagram": "https://instagram.com/codewithharry",
+        "facebook": "https://facebook.com/CodeWithHarry",
+        "udemy": "https://goharry.in/python"
+      },
+      "stats": {
+        "totalViews": 1050761677,
+        "totalBookmarks": 2101523,
+        "averageRating": 4.5,
+        "reviewCount": 525380
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "data-science",
+        "python",
+        "web-development",
+        "hindi-tutorials"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/ytc/AIdro_kX3sdbuu3KFmRPsmlu0R5Rx_BhpxwupjtvJmkEdNfla7w=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "FzN_K2E1PzA"
+    },
+    {
+      "id": "creator_015",
+      "name": "Anuj Kumar Sharma",
+      "slug": "anuj-kumar-sharma",
+      "profileImage": "https://yt3.ggpht.com/yZMicQ6ubvvqHV7NYTVQJRFrJc1hMRK3JXEoFl4PVM0eP7E9Yw0Vu83621Vwar3wnj92zyroHg=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Ex-Amazon & Urban Company | Self-Taught Programmer | DSA & System Design Expert | 528K+ YouTube Subscribers",
+      "bio": "Hey, What's up guys, Anuj here. Ex Software Engineer at Amazon & Urban Company and a self-taught programmer. I started this channel to teach you all the things I have learned, things I wish I had known sooner, and things to help you along the way. I'll teach you how to learn new Programming languages, help you understand Data Structures and Algorithms, and develop your soft skills. My goal is to provide you the best advice I can through tutorials so that you can crack the dream company you deserve.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "spring-boot",
+          "name": "Spring Boot",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UC58_wzhvJta3hDSPvRLDAqg",
+          "subscribers": 528000
+        },
+        "website": "https://codingshuttle.com/courses/batchBundle/java-spring-boot-0-to-100",
+        "linkedin": "https://linkedin.com/in/anuj-kumar-sharma-294533138",
+        "instagram": "https://instagram.com/Anuj.Kumar.Sharma",
+        "twitter": "https://twitter.com/anujbhaiya716",
+        "telegram": "https://telegram.me/realanujbhaiya"
+      },
+      "stats": {
+        "totalViews": 45676054,
+        "totalBookmarks": 91352,
+        "averageRating": 4.5,
+        "reviewCount": 22838
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "system-design",
+        "spring-boot",
+        "java",
+        "interview-prep"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/yZMicQ6ubvvqHV7NYTVQJRFrJc1hMRK3JXEoFl4PVM0eP7E9Yw0Vu83621Vwar3wnj92zyroHg=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "IUN9l0ie28w",
+      "company": [
+        "Amazon",
+        "Urban Company"
+      ]
+    },
+    {
+      "id": "creator_016",
+      "name": "Keerti Purswani",
+      "slug": "keerti-purswani",
+      "profileImage": "https://yt3.ggpht.com/9qVthjTZlSPWlttxtMJvUlyJwVc2oq_gSn-dkkHBNgtavD_JlftiAXY4DTIyYSrlSRhaqcd0mw=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Machine Learning & AI Expert | Founder Educosys | 5000+ Live Course Participants | Simplifying DSA, HLD, LLD, MERN, DevOps & AWS | 313K+ YouTube Subscribers",
+      "bio": "Welcome to my channel! Hope you love it ❤️\n\nWith Machine Learning and AI shaping the future, I am now creating beginner-friendly and exciting content on these topics.\n\nI love simplifying learning and making it more accessible for everyone. Whether you are a beginner or advanced coder, this channel has something for you - tutorials, coding videos, and mock interviews where I take on both interviewer and interviewee roles, sharing helpful tips for your preparation.\n\nI run LIVE courses at Educosys, which has 5000+ participants. These include High-Level Design (HLD), Low-Level Design (LLD), Data Structures and Algorithms (DSA), Advanced C++, Project-based learning (MERN + DevOps + AWS) and a Hands-On Generative AI course.\n\nEverything on the channel is arranged in playlists to make navigation easier.\n\nDon't forget to subscribe! 🔔\nThank you for all the support! 💙\n\nYou can find all the course details, including week-wise curriculum and FAQs, here: www.educosys.com",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "machine-learning",
+          "name": "Machine Learning",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "ai",
+          "name": "Artificial Intelligence",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "cpp",
+          "name": "C++",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "mern",
+          "name": "MERN Stack",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "devops",
+          "name": "DevOps",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "aws",
+          "name": "AWS",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "generative-ai",
+          "name": "Generative AI",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCqPw78XvJUKtGiq3TzAcwJQ",
+          "subscribers": 313000
+        },
+        "website": "https://educosys.com",
+        "instagram": "https://instagram.com/educosys",
+        "linkedin": "https://linkedin.com/company/98837223"
+      },
+      "stats": {
+        "totalViews": 12815172,
+        "totalBookmarks": 25630,
+        "averageRating": 4.5,
+        "reviewCount": 6407
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course",
+        "live-session"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "machine-learning",
+        "ai",
+        "generative-ai",
+        "dsa",
+        "system-design",
+        "cpp",
+        "mern-stack",
+        "devops",
+        "aws",
+        "interview-prep",
+        "live-courses"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/9qVthjTZlSPWlttxtMJvUlyJwVc2oq_gSn-dkkHBNgtavD_JlftiAXY4DTIyYSrlSRhaqcd0mw=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "5HZUrrY-P5A"
+    },
+    {
+      "id": "creator_017",
+      "name": "Sanket Singh",
+      "slug": "sanket-singh",
+      "profileImage": "https://yt3.ggpht.com/RvnoGRm0uaOrhbmwqDfyimYv2EcAmk9nrLbBbvnRM1Niryo2FdSJpJDyCR7G44qQD3Bzm8xS=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Software Engineer @ Meta | Ex-Google, Microsoft, LinkedIn | GSoC @ Harvard | AlgoCamp Founder | 83K+ YouTube Subscribers",
+      "bio": "👋 Hello Humans, I'm Sanket Singh, currently working as a Software Engineer at Meta. Previously, I've worked at Google, Microsoft, LinkedIn, and InterviewBit. I am also a former Google Summer of Code Student Developer under the Berkman Klein Center at Harvard University.\n\nMy expertise lies in Tech, Engineering, Software Development, and Coding. Here, I'll be sharing insights, resources, and updates around these topics to help you grow in your tech journey.\n\n📩 For business and collaboration enquiries: singhsanket11103@gmail.com\n📱 Get notified about free lectures and videos on Telegram channel - https://t.me/sanketsinghtelegram\n🎓 Explore my courses on Algocamp: courses.algocamp.io/learn\n📧 For Algocamp related queries: algocamproot@gmail.com\n💬 For doubts or guidance, connect with me on Instagram: https://www.instagram.com/isanketsingh/",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "software-engineering",
+          "name": "Software Engineering",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCuDfiQK9CGFc4Tiz6MrdZ_A",
+          "subscribers": 83400
+        },
+        "website": "https://courses.algocamp.io/learn",
+        "instagram": "https://www.instagram.com/isanketsingh/",
+        "linkedin": "https://www.linkedin.com/in/singhsanket143/",
+        "telegram": "https://t.me/sanketsinghtelegram"
+      },
+      "stats": {
+        "totalViews": 4797188,
+        "totalBookmarks": 9594,
+        "averageRating": 4.5,
+        "reviewCount": 2398
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "system-design",
+        "interview-prep",
+        "software-engineering",
+        "faang",
+        "algocamp",
+        "coding-interview"
+      ],
+      "company": [
+        "Meta",
+        "Google",
+        "Microsoft",
+        "LinkedIn",
+        "InterviewBit"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/RvnoGRm0uaOrhbmwqDfyimYv2EcAmk9nrLbBbvnRM1Niryo2FdSJpJDyCR7G44qQD3Bzm8xS=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "Opw_RorinQI"
+    },
+    {
+      "id": "creator_018",
+      "name": "Neeraj Walia",
+      "slug": "ezsnippat",
+      "profileImage": "https://yt3.ggpht.com/sQlwCNEVDQ-BQ0n-cyHkZ2WykIaz9mCxiq4SlbWjbITYulw75dJQW__AW42O4Y6FfVzaZR-ZBA=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Full Stack Developer & Tech Educator | 734K+ YouTube Subscribers | Web Dev, DSA & AI Content Creator",
+      "bio": "Neeraj Walia is a passionate full-stack developer and tech educator with over 734,000 YouTube subscribers. He creates high-quality tutorials on web development, data structures & algorithms, system design, and AI technologies. His mission is to make tech education accessible and help developers earn from social media using AI. Through EzSnippet, he shares practical coding knowledge that has helped millions of developers worldwide improve their skills and advance their careers.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "advanced"
+        },
+        {
+          "id": "ai-ml",
+          "name": "Artificial Intelligence & Machine Learning",
+          "proficiencyLevel": "intermediate"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCrmsp2voP5agAXWHvEPvxsg",
+          "subscribers": 734000
+        },
+        "website": "https://ezsnippet.com",
+        "linkedin": "https://www.linkedin.com/in/neerajwalia",
+        "instagram": "https://www.instagram.com/ezsnippat"
+      },
+      "stats": {
+        "totalViews": 213452589,
+        "totalBookmarks": 426905,
+        "averageRating": 4.5,
+        "reviewCount": 106726
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "web-development",
+        "dsa",
+        "system-design",
+        "react",
+        "javascript",
+        "nodejs",
+        "ai",
+        "content-creation"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/sQlwCNEVDQ-BQ0n-cyHkZ2WykIaz9mCxiq4SlbWjbITYulw75dJQW__AW42O4Y6FfVzaZR-ZBA=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "S76p1jhKO8M"
+    },
+    {
+      "id": "creator_019",
+      "name": "Fraz",
+      "slug": "mohammad-fraz",
+      "profileImage": "https://yt3.ggpht.com/ULtErne6BCpH55ZB0rnUyZzP6GpStxW0FZ4d_6nPM_5EHCsPhNDyXiOCKtzxTxwM140rP9bW5Q=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Ex-Google Software Engineer | Founder of LearnYard | 551K+ YouTube Subscribers | Tech Career & Interview Prep Expert",
+      "bio": "I'm Fraz, an ex-Google engineer, content creator, and the founder of LearnYard. On this channel, I share insights from my tech, entrepreneurship, and beyond journey. I host engaging podcasts with amazing guests, dive into topics about my personal life, and create content that inspires growth and curiosity.\n\nJoin me as I explore the world of innovation, career development, and the stories that shape our lives. Whether you're here for tech talk, life lessons, or just some behind-the-scenes moments, there's something for everyone. I specialize in helping developers crack coding interviews at top tech companies through comprehensive DSA tutorials, system design concepts, and real interview experiences.",
+      "country": "India",
+      "language": [
+        "English"
+      ],
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "system-design",
+          "name": "System Design",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "career-guidance",
+          "name": "Career Guidance",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UC81Q2wnuk5KqOFVgAbq4nUw",
+          "subscribers": 551000
+        },
+        "website": "https://learnyard.com",
+        "linkedin": "https://www.linkedin.com/in/frazmohammad",
+        "instagram": "https://www.instagram.com/frazmohammad",
+        "telegram": "https://t.me/mohammadfrazTG"
+      },
+      "stats": {
+        "totalViews": 51542425,
+        "totalBookmarks": 103084,
+        "averageRating": 4.5,
+        "reviewCount": 25771
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "podcast"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "interview-prep",
+        "system-design",
+        "faang",
+        "career-advice",
+        "competitive-programming",
+        "leetcode"
+      ],
+      "company": [
+        "Google",
+        "LearnYard"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/ULtErne6BCpH55ZB0rnUyZzP6GpStxW0FZ4d_6nPM_5EHCsPhNDyXiOCKtzxTxwM140rP9bW5Q=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "2ODVdUulWnE"
+    },
+    {
+      "id": "creator_020",
+      "name": "freeCodeCamp.org",
+      "slug": "freecodecamp",
+      "profileImage": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "World's Largest Free Coding Education Platform | 11.4M+ YouTube Subscribers | Learn to Code for Free | 501(c)(3) Nonprofit",
+      "bio": "Learn math, programming, and computer science for free. freeCodeCamp.org is a 501(c)(3) tax-exempt charity dedicated to making tech education accessible to everyone. We also run a free interactive learning platform at freecodecamp.org where millions of people learn to code and build projects to earn certifications. Our YouTube channel provides comprehensive tutorials on web development, data science, machine learning, cybersecurity, and more. With over 11 million subscribers and nearly 1 billion views, we're the world's largest coding education channel, offering thousands of hours of free, high-quality content to help you start or advance your career in tech.",
+      "country": "United States",
+      "language": [
+        "English"
+      ],
+      "topics": [
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "ai-ml",
+          "name": "Artificial Intelligence & Machine Learning",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "data-science",
+          "name": "Data Science",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "cybersecurity",
+          "name": "Cybersecurity",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "mobile-development",
+          "name": "Mobile Development",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
+          "subscribers": 11400000
+        },
+        "website": "https://www.freecodecamp.org",
+        "twitter": "https://twitter.com/freecodecamp",
+        "github": "https://github.com/freeCodeCamp",
+        "linkedin": "https://www.linkedin.com/school/free-code-camp",
+        "discord": "https://discord.gg/freecodecamp"
+      },
+      "stats": {
+        "totalViews": 931229133,
+        "totalBookmarks": 1862458,
+        "averageRating": 4.5,
+        "reviewCount": 465614
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course",
+        "article"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "web-development",
+        "javascript",
+        "python",
+        "react",
+        "nodejs",
+        "data-science",
+        "machine-learning",
+        "ai",
+        "cybersecurity",
+        "free-courses",
+        "certifications"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "Zo8AxO6sTQA"
+    },
+    {
+      "id": "creator_021",
+      "name": "Kunal Kushwaha",
+      "slug": "kunal-kushwaha",
+      "profileImage": "https://yt3.ggpht.com/O8WpyZ5fkSpxQJDMA1N1WZeUp4foB4LTDeaQrRlZX_Ue4GTyMnz2J2yi4kXR4BNpGI55uzEs=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Senior Developer Advocate @ CAST AI | Founder of WeMakeDevs | 856K+ YouTube Subscribers | Cloud-Native & Open Source Advocate",
+      "bio": "Kunal Kushwaha is a Senior Developer Advocate at CAST AI, where he leads developer relations in the EMEA region, focusing on cloud-native technologies and AI, helping companies modernize their infrastructure and adopt innovative solutions. He is also the founder of WeMakeDevs, a community initiative where he mentors individuals in tech. His educational content on YouTube has been watched by millions. A passionate advocate for open source, Kunal regularly speaks at industry conferences on cloud, DevOps, and software development. Through his comprehensive courses on DSA, web development, and DevOps, he has helped thousands of students break into tech and land their dream jobs.",
+      "country": "United Kingdom",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "devops",
+          "name": "DevOps",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "cloud-computing",
+          "name": "Cloud Computing",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "open-source",
+          "name": "Open Source",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCBGOUQHNNtNGcGzVq5rIXjw",
+          "subscribers": 856000
+        },
+        "website": "https://www.wemakedevs.org",
+        "linkedin": "https://www.linkedin.com/in/kunal-kushwaha",
+        "twitter": "https://twitter.com/kunalstwt",
+        "github": "https://github.com/kunal-kushwaha"
+      },
+      "stats": {
+        "totalViews": 58547422,
+        "totalBookmarks": 117094,
+        "averageRating": 4.5,
+        "reviewCount": 29273
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "dsa",
+        "web-development",
+        "devops",
+        "cloud",
+        "kubernetes",
+        "docker",
+        "open-source",
+        "java",
+        "git",
+        "career-guidance"
+      ],
+      "company": [
+        "CAST AI",
+        "WeMakeDevs"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/O8WpyZ5fkSpxQJDMA1N1WZeUp4foB4LTDeaQrRlZX_Ue4GTyMnz2J2yi4kXR4BNpGI55uzEs=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "t9UxeTer3sM"
+    },
+    {
+      "id": "creator_022",
+      "name": "Krish Naik",
+      "slug": "krish-naik",
+      "profileImage": "https://yt3.ggpht.com/r0lRsN4EgVg_h9TfhKoK-oa9SGtmC4QxvwhEYFB4VWoRXtxsQoyhh2WvrRxpxciTYwh4D4_W=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Founder of KrishAI Technologies | 1.34M+ YouTube Subscribers | AI/ML Expert with 10+ Years Experience | Data Science Educator",
+      "bio": "I am the Founder of KrishAI Technologies Private Limited and my experience is pioneering in machine learning, deep learning, and computer vision. An educator and mentor with over 10 years' experience in the industry, I have delivered over 30 tech talks on data science, machine learning, and AI at various meetups, technical institutions, and community-arranged events. This is my YouTube channel where I explain various topics on machine learning, deep learning, and AI with many real-world problem scenarios. My mission is to democratize AI education and help aspiring data scientists and ML engineers build practical skills through comprehensive tutorials, projects, and industry insights.",
+      "country": "India",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "ai-ml",
+          "name": "Artificial Intelligence & Machine Learning",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "data-science",
+          "name": "Data Science",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "deep-learning",
+          "name": "Deep Learning",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "nlp",
+          "name": "Natural Language Processing",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "computer-vision",
+          "name": "Computer Vision",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCNU_lfiiWBdtULKOw6X0Dig",
+          "subscribers": 1340000
+        },
+        "website": "https://krishai.com",
+        "linkedin": "https://www.linkedin.com/in/naikkrish",
+        "udemy": "https://www.udemy.com/user/krishnaik06"
+      },
+      "stats": {
+        "totalViews": 128716698,
+        "totalBookmarks": 257433,
+        "averageRating": 4.5,
+        "reviewCount": 64358
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "machine-learning",
+        "deep-learning",
+        "ai",
+        "data-science",
+        "python",
+        "nlp",
+        "computer-vision",
+        "tensorflow",
+        "pytorch",
+        "mlops"
+      ],
+      "company": [
+        "KrishAI Technologies"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/r0lRsN4EgVg_h9TfhKoK-oa9SGtmC4QxvwhEYFB4VWoRXtxsQoyhh2WvrRxpxciTYwh4D4_W=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "9luadpdoF-g"
+    },
+    {
+      "id": "creator_023",
+      "name": "codebasics",
+      "slug": "codebasics",
+      "profileImage": "https://yt3.ggpht.com/KsiMgWx72rX242hG5UIPVMwlIc5i8LUXMDRLLfa8bJvtJmwiMNU4LDveGqQZBx1g8VI-8OGKmD4=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "AI Professional with 14+ Years Experience | Ex-Bloomberg, NVIDIA | Co-Founder of AtliQ | 1.44M+ YouTube Subscribers | Data Science Educator",
+      "bio": "I am Dhaval Patel, an AI professional with 14 years of experience with big tech companies such as Bloomberg and NVIDIA. I am also a co-founder of AI services company AtliQ. The co-founder of this channel Hemanand Vadivel has 6+ years of DATA INDUSTRY experience in Europe. We teach data analytics, data science, and AI on this channel. All our content is highly relevant to the industry.\n\nVisit https://codebasics.io/ for my video courses that teach technology most simplistically and practically! From Python basics to advanced machine learning, we cover everything you need to build a successful career in data science and AI. Our tutorials focus on real-world projects and practical applications that you can use immediately in your job or business.",
+      "country": "United States",
+      "language": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        {
+          "id": "data-science",
+          "name": "Data Science",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "ai-ml",
+          "name": "Artificial Intelligence & Machine Learning",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "data-analytics",
+          "name": "Data Analytics",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "python",
+          "name": "Python Programming",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "sql",
+          "name": "SQL & Databases",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ",
+          "subscribers": 1440000
+        },
+        "website": "https://codebasics.io",
+        "linkedin": "https://www.linkedin.com/in/dhavalsays",
+        "instagram": "https://www.instagram.com/codebasicshub"
+      },
+      "stats": {
+        "totalViews": 148594229,
+        "totalBookmarks": 297188,
+        "averageRating": 4.5,
+        "reviewCount": 74297
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "data-science",
+        "machine-learning",
+        "ai",
+        "python",
+        "sql",
+        "data-analytics",
+        "pandas",
+        "power-bi",
+        "excel",
+        "statistics"
+      ],
+      "company": [
+        "AtliQ",
+        "NVIDIA",
+        "Bloomberg"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/KsiMgWx72rX242hG5UIPVMwlIc5i8LUXMDRLLfa8bJvtJmwiMNU4LDveGqQZBx1g8VI-8OGKmD4=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "d8U2G2_7dnM"
+    },
+    {
+      "id": "creator_024",
+      "name": "Programming with Mosh",
+      "slug": "programming-with-mosh",
+      "profileImage": "https://yt3.ggpht.com/HCv0fXFEEcD0HRyF0_qR1K7b7qO3KCzmIoyH1DEJYB94CIUFhIE5i2t2IDIPX97W1-DK4hegww=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Software Engineer with 20+ Years Experience | 4.91M+ YouTube Subscribers | Best-Selling Instructor | Clear, Practical Coding Tutorials",
+      "bio": "Hi! I'm Mosh 👋, a software engineer with over 20 years of experience. I'm all about clear, concise, practical coding tutorials – no fluff, just the good stuff! My courses focus on real-world projects and the skills that will get you hired. I've helped millions of students transform their careers through comprehensive tutorials on JavaScript, Python, React, Node.js, C#, and more.\n\nWant to level up your skills? Subscribe and hit the bell to get notified when I upload new videos! My teaching philosophy is simple: make complex topics easy to understand, focus on practical applications, and help you build projects that matter. Whether you're a complete beginner or an experienced developer looking to learn new technologies, my channel has something for everyone.",
+      "country": "United States",
+      "language": [
+        "English"
+      ],
+      "topics": [
+        {
+          "id": "web-development",
+          "name": "Web Development",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "python",
+          "name": "Python Programming",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "react",
+          "name": "React",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "nodejs",
+          "name": "Node.js",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "csharp",
+          "name": "C# Programming",
+          "proficiencyLevel": "expert"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCWv7vMbMWH4-V0ZXdmDpPBA",
+          "subscribers": 4910000
+        },
+        "website": "https://codewithmosh.com",
+        "linkedin": "https://www.linkedin.com/in/codewithmosh",
+        "twitter": "https://twitter.com/moshhamedani"
+      },
+      "stats": {
+        "totalViews": 259737333,
+        "totalBookmarks": 519474,
+        "averageRating": 4.5,
+        "reviewCount": 129868
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "tutorial",
+        "course"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "javascript",
+        "python",
+        "react",
+        "nodejs",
+        "csharp",
+        "web-development",
+        "typescript",
+        "angular",
+        "django",
+        "sql"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/HCv0fXFEEcD0HRyF0_qR1K7b7qO3KCzmIoyH1DEJYB94CIUFhIE5i2t2IDIPX97W1-DK4hegww=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "CIXT-kc3l6g"
+    },
+    {
+      "id": "creator_025",
+      "name": "Sahil & Sarra",
+      "slug": "sahil-and-sarra",
+      "profileImage": "https://yt3.ggpht.com/YRddaijKLyie0CDS5fBDDt99mc3gj_z_FD71Avj13kdoDDPqxhDuU-njVXTuBB4XINwdfgPN_g=s800-c-k-c0x00ffffff-no-rj",
+      "headline": "Tech Industry Insiders | 873K+ YouTube Subscribers | Career Advice, Interview Prep & Life in Tech",
+      "bio": "On this channel, Sahil and Sarra share their experiences in the tech industry. Subscribe and hit the notification button to stay up-to-date on new content :)\n\nAu revoir!\n\nDISCLAIMER: All opinions shared on this channel are our own and don't express views or opinions of our employers. We only use our experiences and public knowledge to make our content. NO CONFIDENTIAL INFORMATION of our employers is used or shared on this channel. This is not a Professional Coaching channel, it only highlights their personal tech journey.\n\nSahil and Sarra are software engineers who share authentic insights into working in the tech industry. From interview preparation and career growth to day-in-the-life vlogs and tech industry trends, they provide valuable guidance for aspiring and current software engineers. Their content covers everything from landing your first tech job to navigating career transitions at major tech companies.",
+      "country": "Canada",
+      "language": [
+        "English"
+      ],
+      "topics": [
+        {
+          "id": "career-guidance",
+          "name": "Career Guidance",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "interview-prep",
+          "name": "Interview Preparation",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "software-engineering",
+          "name": "Software Engineering",
+          "proficiencyLevel": "expert"
+        },
+        {
+          "id": "dsa",
+          "name": "Data Structures & Algorithms",
+          "proficiencyLevel": "advanced"
+        }
+      ],
+      "platforms": {
+        "youtube": {
+          "url": "https://youtube.com/channel/UCkcqmxjMXaBb0kDWqqSEU1g",
+          "subscribers": 873000
+        },
+        "instagram": "https://www.instagram.com/sahilandsarra",
+        "linkedin": "https://www.linkedin.com/in/sahilandsarra"
+      },
+      "stats": {
+        "totalViews": 92595234,
+        "totalBookmarks": 185190,
+        "averageRating": 4.5,
+        "reviewCount": 46297
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedBy": "CreatorHub Team",
+        "verifiedDate": "2025-12-27"
+      },
+      "contentTypes": [
+        "video",
+        "vlog",
+        "tutorial"
+      ],
+      "experienceLevel": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "tags": [
+        "career-advice",
+        "interview-prep",
+        "software-engineering",
+        "faang",
+        "tech-industry",
+        "coding-interview",
+        "tech-vlogs",
+        "career-growth"
+      ],
+      "isPremium": false,
+      "isFeatured": true,
+      "thumbnailUrl": "https://yt3.ggpht.com/YRddaijKLyie0CDS5fBDDt99mc3gj_z_FD71Avj13kdoDDPqxhDuU-njVXTuBB4XINwdfgPN_g=s800-c-k-c0x00ffffff-no-rj",
+      "featuredVideo": "sdMpxjfrjhI"
+    }
+  ],
+  "metadata": {
+    "totalCreators": 25,
+    "version": "1.0.0",
+    "lastUpdated": "2025-12-27T17:52:42.537293Z"
+  }
+}
